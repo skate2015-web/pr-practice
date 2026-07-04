@@ -1,0 +1,17 @@
+# Python 3.11+
+# Anthropic SDK für den Agent-Loop (Claude)
+anthropic~=0.69
+
+# PDF-Text + Seitenzahlen extrahieren
+pypdf~=5.1
+
+# Mehrsprachige Embeddings (deutsche Texte!) + Vektor-Suche
+sentence-transformers~=3.3
+faiss-cpu~=1.9
+numpy~=2.1
+
+# HTTP für PubMed E-utilities und Websuche
+requests~=2.32
+
+# Schöne CLI-Ausgabe
+rich~=13.9
