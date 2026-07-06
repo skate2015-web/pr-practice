@@ -11,4 +11,4 @@ This project exists so I can learn how to:
 - commit it
 - open a pull request
 
-Welcome, and thanks for taking a look at this repostiory!
+Welcome, and thanks for taking a look at this repository!
