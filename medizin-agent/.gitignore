@@ -1,0 +1,8 @@
+# Vektor-Index — lokal generiert, nicht versionieren
+.index/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
